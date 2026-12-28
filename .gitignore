@@ -1,0 +1,15 @@
+# C++ 빌드 결과
+*.o
+*.obj
+*.exe
+*.out
+build/
+/hello
+
+# Rust 빌드 결과
+target/
+
+# 편집기, 운영체제
+.vs/
+.DS_Store
+Thumbs.db
